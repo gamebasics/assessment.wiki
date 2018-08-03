@@ -1,0 +1,19 @@
+Hierbij ontvang je onze opdracht. Klasse dat je hier je tijd in wilt stoppen!
+Wij vinden het belangrijk dat je code leesbaar is, in het Engels geschreven, goed gestructureerd en voorzien van commentaar. Let erop dat je code uitbreidbaar en onderhoudbaar is, niet alleen voor jezelf maar ook begrijpelijk voor anderen. Uiteraard gaat het er ook om dat de werking van het eindresultaat klopt met de specs.
+
+**Opdracht: “Maak een mini-simulator voor een poulefase bestaande uit 4 teams”**
+
+Gebruik je favoriete programmeeromgeving, bijvoorbeeld Android Studio, om een mini-simulator te maken waarmee je een poule, bestaande uit 4 verschillende teams, kunt simuleren.  
+•	Maak een nieuwe Android app.
+•	Simuleer hierin de wedstrijden en uitslagen van een poule van 4 teams. Er zijn drie rondes, dus zes wedstrijden in totaal.
+•	Houd er rekening mee dat ieder team zijn eigen sterkte heeft (welke spelers in het team spelen, wie er scoort e.d. is niet zo belangrijk in deze opdracht). Dit willen we terugzien in de eindstand (als we heel vaak de poule simuleren, eindigen de betere teams vaker boven de slechtere teams).
+•	De "wedstrijdsimulatie" mag je zo simpel of uitgebreid maken als je zelf wilt. Tip: het gaat ons om de uitslagen en de poulestand, maar hoe meer er zichtbaar is hoe beter.
+•	Het grafisch eindresultaat is minimaal de stand van de poule en wat de onderlinge uitslagen waren. Belangrijk: aan het eind moeten we kunnen zien welke teams doorgaan naar de knock-out fase, denk aan de sortering: 
+o	Punten
+o	Doelsaldo
+o	Doelpunten voor
+o	Doelpunten tegen
+o	Onderling resultaat
+Graag zouden wij de opdracht binnen een week van je ontvangen. Zorg dat je code en een werkende applicatie van GitHub te downloaden zijn. Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
+
+Als je vragen hebt, schroom niet om ze te stellen. Heel veel succes!
