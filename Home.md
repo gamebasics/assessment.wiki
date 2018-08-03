@@ -3,3 +3,5 @@ Welkom op de pagina van de ontwikkelopdrachten die horen bij de sollicitatieproc
 [Sollicitatieopdracht Poulefase](https://github.com/gamebasics/assignment/wiki/Ontwikkelopdracht-Poulefase)
 
 [Sollicitatieopdracht Unity3D](https://github.com/gamebasics/assignment/wiki/Ontwikkelopdracht-Unity3D)
+
+Mocht je feedback hebben over de opdrachten dan horen we het graag. Mail dan naar youri@osm.nl.
