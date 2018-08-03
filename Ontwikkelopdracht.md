@@ -14,6 +14,7 @@ Gebruik je favoriete programmeeromgeving, bijvoorbeeld Android Studio, om een mi
 1. Doelpunten voor
 1. Doelpunten tegen
 1. Onderling resultaat
+
 Graag zouden wij de opdracht binnen een week van je ontvangen. Zorg dat je code en een werkende applicatie van GitHub te downloaden zijn. Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
 
 Als je vragen hebt, schroom niet om ze te stellen. Heel veel succes!
