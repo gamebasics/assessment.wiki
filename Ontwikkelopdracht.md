@@ -8,12 +8,13 @@ Gebruik je favoriete programmeeromgeving, bijvoorbeeld Android Studio, om een mi
 * Simuleer hierin de wedstrijden en uitslagen van een poule van 4 teams. Er zijn drie rondes, dus zes wedstrijden in totaal.
 * Houd er rekening mee dat ieder team zijn eigen sterkte heeft (welke spelers in het team spelen, wie er scoort e.d. is niet zo belangrijk in deze opdracht). Dit willen we terugzien in de eindstand (als we heel vaak de poule simuleren, eindigen de betere teams vaker boven de slechtere teams).
 * De "wedstrijdsimulatie" mag je zo simpel of uitgebreid maken als je zelf wilt. Tip: het gaat ons om de uitslagen en de poulestand, maar hoe meer er zichtbaar is hoe beter.
-* Het grafisch eindresultaat is minimaal de stand van de poule en wat de onderlinge uitslagen waren. Belangrijk: aan het eind moeten we kunnen zien welke teams doorgaan naar de knock-out fase, denk aan de sortering: 
-** Punten
-** Doelsaldo
-** Doelpunten voor
-** Doelpunten tegen
-** Onderling resultaat
+* Het grafisch eindresultaat is minimaal de stand van de poule en wat de onderlinge uitslagen waren. Belangrijk: aan het eind moeten we kunnen zien welke teams doorgaan naar de knock-out fase, denk aan de sortering:
+
+* * Punten
+* * Doelsaldo
+* * Doelpunten voor
+* * Doelpunten tegen
+* * Onderling resultaat
 Graag zouden wij de opdracht binnen een week van je ontvangen. Zorg dat je code en een werkende applicatie van GitHub te downloaden zijn. Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
 
 Als je vragen hebt, schroom niet om ze te stellen. Heel veel succes!
