@@ -6,11 +6,10 @@ Wij vinden het belangrijk dat je code leesbaar is, in het Engels geschreven, goe
 
 Gebruik Unity3D om een simpele game te maken waarbij je in een 3D-omgeving met swipe gestures een object (bal) naar een ander object (doel) kan schieten.  
 
-•	Maak een nieuwe applicatie.
-•	iOS of Android, de keuze is aan jou.
-•	Grafisch mooi is geen eis. We kijken voornamelijk naar de werking, de projectstructuur en de code.
-•	Je mag de werking van het spel zo uitgebreid maken als je wilt (extra obstakels, effect aan de bal, bedenk het 
-maar), zolang je maar minimaal met een simpele swipe op goal kunt schieten.
+* Maak een nieuwe applicatie.
+* iOS of Android, de keuze is aan jou.
+* Grafisch mooi is geen eis. We kijken voornamelijk naar de werking, de projectstructuur en de code.
+* Je mag de werking van het spel zo uitgebreid maken als je wilt (extra obstakels, effect aan de bal, bedenk het maar), zolang je maar minimaal met een simpele swipe op goal kunt schieten.
 
 Het resultaat van de opdracht zouden we graag een week na versturen van deze opdracht willen ontvangen. Eerder mag natuurlijk ook. Mocht het je niet lukken om de opdracht binnen een week af te ronden dan horen we dat graag zo vroeg mogelijk van je.
 
