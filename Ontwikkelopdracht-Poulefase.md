@@ -1,6 +1,6 @@
 Hierbij ontvang je onze opdracht. Klasse dat je hier je tijd in wilt stoppen!
 
-Wij vinden het belangrijk dat je code leesbaar is, in het Engels geschreven, goed gestructureerd en voorzien van commentaar. Let erop dat je code testbaar, uitbreidbaar en onderhoudbaar is, niet alleen voor jezelf maar ook begrijpelijk voor anderen. Houdt daarbij rekening met de [SOLID](https://nl.wikipedia.org/wiki/SOLID)-principes. Uiteraard gaat het er ook om dat de werking van het eindresultaat klopt met de specs.
+Wij vinden het belangrijk dat je code leesbaar is, in het Engels geschreven, goed gestructureerd en voorzien van commentaar. Let erop dat je code testbaar, uitbreidbaar en onderhoudbaar is, niet alleen voor jezelf maar ook begrijpelijk voor anderen. Houd daarbij rekening met de [SOLID](https://nl.wikipedia.org/wiki/SOLID)-principes. Uiteraard gaat het er ook om dat de werking van het eindresultaat klopt met de specs.
 
 **Opdracht: “Maak een mini-simulator voor een poulefase bestaande uit 4 teams”**
 
