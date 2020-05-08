@@ -19,6 +19,8 @@ Maak een mini-simulator waarmee je een poule, bestaande uit 4 verschillende team
 
 Bedenk goed voor welke vacature je solliciteert. Is dit voor Android? Maak dan je opdracht in Android Studio. Solliciteer je voor web? Lever dan een website op. Is de vacature meer gericht op de backend? Laat dan zien wat je in huis hebt op het gebied van .NET en concentreer je op de simulatie en niet op het grafisch eindresultaat.
 
+In de uiteindelijke beoordeling van de gemaakte opdracht kijken we naar architectuur, onderhoudbaarheid, uitbreidbaarheid en testbaarheid.
+
 Graag zouden wij de opdracht binnen een week van je ontvangen. Mocht dit niet gaan lukken, laat het ons dan even weten! Zorg dat je code en een werkende applicatie van GitHub te downloaden zijn. Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
 
 Als je vragen hebt, schroom niet om ze te stellen. Heel veel succes!
