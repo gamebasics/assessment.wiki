@@ -1,6 +1,6 @@
 Hierbij ontvang je onze opdracht. Klasse dat je hier je tijd in wilt stoppen!
 
-Wij vinden het belangrijk dat je we goed inzicht verkrijgen in hoe je te werk gaat als Quality Assurance Engineer. Deze opdracht moet ons helpen om daar inzicht in te verkrijgen.
+We vinden het belangrijk dat we goed inzicht krijgen in hoe je te werk gaat als Quality Assurance Engineer. Deze opdracht moet ons daarbij helpen.
 
 **Opdracht: “Stel testscenario's op voor OSM oefenwedstrijden en vertaal deze naar een aanpak voor automatische tests”**
 
