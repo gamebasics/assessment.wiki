@@ -10,7 +10,7 @@ Scenario’s
 * Vind je in dit proces een bug (onwaarschijnlijk, maar we sluiten het niet uit) laat dit ons weten in een goede beschrijving incl. stappenplan. Bonuspunten gegarandeerd!
 
 Automatiseren
-* Gebruik de testscenario's voor oefenwedstrijden om een aanpak op te stellen voor het automatiseren van tests binnen de game-engine Unity. Welke testvorm zou je gebruiken voor welk scenario?
+* Gebruik de testscenario's voor oefenwedstrijden om een aanpak op te stellen voor het automatiseren van tests binnen de game-engine Unity. Hoe zou je dit aanpakken? Welke testvorm zou je gebruiken voor welk scenario?
 * Geef ons inzicht in de stappen die je onderneemt. Beschrijf deze in maximaal één a4-tje, incl. eventueel schematisch overzicht.
 
 In de uiteindelijke beoordeling van de gemaakte opdracht kijken we vooral naar de onderbouwing van je gemaakte keuzes. We willen graag weten waarom je bepaalde beslissingen neemt.
