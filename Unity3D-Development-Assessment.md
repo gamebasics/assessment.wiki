@@ -1,6 +1,8 @@
 Hereby you receive the game development assessment. Great that you’re willing to put effort into this assessment and show your skills!
 
-One of the most important aspects of this assessment is that your code needs to be readable, clean, well structured, commented and written in English. Also keep in mind that it needs to be testable, extensible and maintainable, not only to you but also to others to understand it. To be able to achieve this we would encourage you to put SOLID-principles into practice. Besides this, we’ll also compare the final result with the specifications we’ve given you.
+One of the most important aspects of this assessment is that your code needs to be readable, clean, well structured, commented and written in English. Also keep in mind that it needs to be testable, extensible and maintainable, not only to you but also to others to understand it. To be able to achieve this we would encourage you to put [SOLID](https://nl.wikipedia.org/wiki/SOLID) principles into practice. Besides this, we’ll also compare the final result with the specifications we’ve given you.
+
+<img align="right" src="https://www.gamebasics.nl/wp-content/uploads/2022/08/assessment-unity3d-gamedev-wireframe-1.jpg">
 
 **Create a mini: "Whac-a-mole" game.**
 * Use Unity3D and C# for this
@@ -18,7 +20,7 @@ _Game design rules_
 * At the end of the game you’ll present the player with its score
 * The score achieved needs to be saved between app sessions
 * Player scores needs to be visible within a high score list together with previous scores and scrollable
-* Wireframes are provided to give you guidance on what graphical user interfaces to create. However you’ll be free to fill in some of the gaps and add additional elements yourself.
+* Wireframes on the right are provided to give you guidance on what graphical user interfaces to create. However you’ll be free to fill in some of the gaps and add additional elements yourself.
 
 The result needs to be completed within a week after receiving the assessment. However if you’re not able to finish the project within this timespan, let us know as soon as possible. Whenever we’ve received your assessment results, we’ll take a look and let you know as soon as possible if a follow up meeting will be planned.
 
