@@ -18,7 +18,7 @@ Create a mini simulator that allows you to simulate a group consisting of 4 diff
 4. Goals against
 5. Head 2 head result
 
-We value a good technical implementation of the UI, where the platform specific rules are met. If you are in the early years of your carreer and lack the experience to do this, we appreciate a beautiful and creative design for the UI.
+We value a good technical implementation of the UI, where the platform specific standards are met. If you are in the early stage of your career and lack the experience to do this, we appreciate effort in a beautiful and creative UI.
 
 Think carefully for which vacancy you are applying for. Is this for Android? Then create your assignment in Android Studio. Are you applying for web? Then deliver a website. Is the vacancy more focused on the backend? Then show what you have in the field of .NET and concentrate on the simulation and not on the graphical end result.
 
