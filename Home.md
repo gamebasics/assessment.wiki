@@ -4,4 +4,4 @@ Welkom op de pagina van de ontwikkelopdrachten die horen bij de sollicitatieproc
 
 [Sollicitatieopdracht Unity3D](https://github.com/gamebasics/assessment/wiki/Unity3D-Development-Assessment)
 
-Mocht je feedback hebben over de opdrachten dan horen we het graag. Mail dan naar youri@osm.nl.
+Mocht je feedback hebben over de opdrachten dan horen we het graag. Mail dan naar vacatures@gamebasics.nl.
