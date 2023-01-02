@@ -4,6 +4,8 @@ We believe it is important that your code is readable, written in English, well 
 
 **Assignment: “Make a mini-simulator for a group stage consisting of 4 teams”**
 
+<img align="right" src="https://www.gamebasics.nl/wp-content/uploads/2023/01/Sollicitatie-opdracht-wireframe-voorbeeld.png">
+
 Create a mini simulator that allows you to simulate a group consisting of 4 different teams.
 
 * Create a new application / website.
