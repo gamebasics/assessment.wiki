@@ -30,7 +30,7 @@ Iedereen kijkt nu naar jou, want de kwaliteit moet goed gewaarborgd worden. Onde
 
 **2.2** Beschrijf daarnaast kort wat je anders zou doen indien je wel over voldoende tijd zou beschikken om de kwaliteit te waarborgen.
 
-Gebruik voor deze opdracht maximaal 1 A4'tje. Bij het beoordelen van de opdracht kijken we vooral naar waarom je bepaalde keuzes maakt en of je een helder en gestructureerd stappenplan kunt maken.
+Houd het kort en krachtig, gebruik voor deze opdracht dus maximaal 1 A4'tje. Bij het beoordelen van de opdracht kijken we vooral naar waarom je bepaalde keuzes maakt en of je een helder en gestructureerd stappenplan kunt maken.
 
 Graag zouden wij het resultaat binnen een week van je ontvangen. Mocht dit niet gaan lukken, laat het ons dan even weten! Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
 
