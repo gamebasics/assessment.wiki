@@ -15,10 +15,10 @@ Stel je voor dat onder hoge tijdsdruk een aanpassing gemaakt is aan OSM waardoor
 
 Iedereen kijkt nu naar jou, want de kwaliteit moet goed gewaarborgd worden. Onder de twee testers die je kunnen helpen heerst onzekerheid of de tijd die ze nog hebben genoeg is om het project af te ronden. Er zal dus duidelijk geprioriteerd moeten worden en interne stakeholders moeten worden gemanaged.
 
-2.1 Beschrijf welke stappen je onderneemt om te zorgen dat je zo goed mogelijk gaat waarborgen dat de game van de hoogste kwaliteit blijft en op tijd wordt opgeleverd.
+2.1 Beschrijf welke stappen je onderneemt om te zorgen dat je zo goed mogelijk gaat waarborgen dat de game van de hoogste kwaliteit blijft en op tijd wordt opgeleverd. We zijn hierbij niet op zoek naar een uitgebreid testplan, maar vooral welke keuzes je maakt en waarom je dat doet.
 
 2.2 Beschrijf daarnaast kort wat je anders zou doen indien je wel over voldoende tijd zou beschikken om de kwaliteit te waarborgen.
 
-Graag zouden wij de opdracht binnen een week van je ontvangen. Mocht dit niet gaan lukken, laat het ons dan even weten! Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
+Gebruik voor deze opdracht maximaal twee A4-tjes. Graag zouden wij de opdracht binnen een week van je ontvangen. Mocht dit niet gaan lukken, laat het ons dan even weten! Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
 
 Als je vragen hebt, schroom niet om ze te stellen. Heel veel succes!
