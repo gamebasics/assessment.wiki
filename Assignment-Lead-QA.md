@@ -13,6 +13,14 @@ Beschrijf de testscenario’s vanuit verschillende relevante invalshoeken (denk 
 
 Stel je voor dat onder hoge tijdsdruk een aanpassing gemaakt is aan OSM waardoor gebruikers toestemming moeten geven voordat hun persoonlijke informatie (IP, apparaatinformatie) kan worden gebruikt in advertenties. De developers hebben hiervoor een aanpassing moeten maken in het authenticatiesysteem en jouw team van testers kan pas de kwaliteit controleren nadat de aanpassing wordt opgeleverd. Gezien het risico dat een aanpassing in het authenticatiesysteem met zich meebrengt - je zal er maar voor zorgen dat gebruikers niet meer bij hun account kunnen - is het van het grootste belang dat dit goed gaat. Het is vandaag maandagmiddag en uiterlijk donderdag moet de aanpassing vanuit de PlayStore te downloaden zijn. De developers verwachten dinsdag in de loop van de dag helemaal klaar te zijn. Uitstel van de deadline is niet mogelijk omdat deze wordt bepaalt door wet- en regelgeving.
 
+Betrokken bij deze situatie zijn:
+- Product Manager OSM
+- Developers OSM
+- Twee QA die werken aan OSM, 4 die werken aan andere producten
+- Jouw leidinggevende (Directeur Development)
+- Legal (want: wet- en regelgeving)
+- Security (want: authenticatieproces)
+
 Iedereen kijkt nu naar jou, want de kwaliteit moet goed gewaarborgd worden. Onder de twee testers die je kunnen helpen heerst onzekerheid of de tijd die ze nog hebben genoeg is om het project af te ronden. Er zal dus duidelijk geprioriteerd moeten worden en interne stakeholders moeten worden gemanaged.
 
 2.1 Beschrijf welke stappen je onderneemt om te zorgen dat je zo goed mogelijk gaat waarborgen dat de game van de hoogste kwaliteit blijft en op tijd wordt opgeleverd. We zijn hierbij niet op zoek naar een uitgebreid testplan, maar vooral welke keuzes je maakt en waarom je dat doet.
