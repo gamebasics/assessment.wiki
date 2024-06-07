@@ -4,6 +4,8 @@ One of the most important aspects of this assessment is that your code needs to 
 
 <img align="right" src="https://www.gamebasics.nl/wp-content/uploads/2022/08/assessment-unity3d-gamedev-wireframe-1.jpg">
 
+Please use Unity 2022.3.31f1 for this assessment.
+
 **Create a mini: "Whac-a-mole" game.**
 * Use Unity3D and C# for this
 * It must be able to run on iOS or Android, the choice of platform is yours
