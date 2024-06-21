@@ -1,6 +1,6 @@
 Hereby you receive the game development assessment. Great that you’re willing to put effort into this assessment and show your skills!
 
-One of the most important aspects of this assessment is that your code needs to be readable, clean, well structured, commented and written in English. Also keep in mind that it needs to be testable, extensible and maintainable, not only to you but also to others to understand it. To be able to achieve this we would encourage you to put [SOLID](https://nl.wikipedia.org/wiki/SOLID) principles into practice. Besides this, we’ll also compare the final result with the specifications we’ve given you.
+One of the most important aspects of this assessment is that your code needs to be readable, clean, well structured, commented and written in English. Also keep in mind that it needs to be testable, extensible and maintainable, not only to you but also to others to understand it. To be able to achieve this we would urge you to put [SOLID](https://nl.wikipedia.org/wiki/SOLID) principles into practice. Besides this, we’ll also compare the final result with the specifications we’ve given you.
 
 <img align="right" src="https://www.gamebasics.nl/wp-content/uploads/2022/08/assessment-unity3d-gamedev-wireframe-1.jpg">
 
@@ -10,7 +10,8 @@ Please use Unity 2022.3.31f1 for this assessment.
 * Use Unity3D and C# for this
 * It must be able to run on iOS or Android, the choice of platform is yours
 * Art doesn’t matter but functionality, code and project structure does.
-* You are free to apply your own art of additional functionalities
+* You are free to apply your own art or additional functionalities
+* Document any design decisions in comments or seperate .txt
 * Provide us with a Github repository link from where we can access your project
 * Include a working iOS or Android application
 
