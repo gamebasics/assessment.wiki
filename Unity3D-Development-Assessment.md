@@ -8,14 +8,14 @@ Please use Unity 2022.3.31f1 for this assessment.
 
 **Create a mini: "Whac-a-mole" game.**
 * Use Unity3D and C# for this
+* Use the [SOLID](https://nl.wikipedia.org/wiki/SOLID) principles for structuring your code
+* Use any of the following UI design patterns: MVC / MVVM / VIPER / MVP
 * It must be able to run on iOS or Android, the choice of platform is yours
 * Art doesn’t matter but functionality, code and project structure does.
 * You are free to apply your own art or additional functionalities
 * Document any design decisions in comments, git history or seperate .txt
 * Provide us with a Github repository link from where we can access your project
 * Include a working iOS or Android application
-* Use the [SOLID](https://nl.wikipedia.org/wiki/SOLID) principles for structuring your code
-* Use any of the following UI design patterns: MVC / MVVM / VIPER / MVP
 
 _Game design rules_
 * The game contains a timer to play it for x seconds
@@ -23,7 +23,7 @@ _Game design rules_
 * Hitting a mole will give you x score
 * Player needs to be able to keep track of its score
 * At the end of the game you’ll present the player with its score
-* The score achieved needs to be saved between app sessions
+* The score achieved and name need to be saved between app sessions
 * Player scores needs to be visible within a high score list together with previous scores and scrollable
 * Wireframes on the right are provided to give you guidance on what graphical user interfaces to create. However you’ll be free to fill in some of the gaps and add additional elements yourself.
 
