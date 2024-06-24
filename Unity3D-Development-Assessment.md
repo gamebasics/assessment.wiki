@@ -10,6 +10,7 @@ Please use Unity 2022.3.31f1 for this assessment.
 * Use Unity3D and C# for this
 * Use the [SOLID](https://nl.wikipedia.org/wiki/SOLID) principles for structuring your code
 * Use any of the following UI design patterns: MVC / MVVM / VIPER / MVP
+* The code must be extendable, maintainable and testable
 * It must be able to run on iOS or Android, the choice of platform is yours
 * Art doesn’t matter but functionality, code and project structure does.
 * You are free to apply your own art or additional functionalities
