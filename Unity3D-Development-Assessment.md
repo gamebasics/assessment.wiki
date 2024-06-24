@@ -11,7 +11,7 @@ Please use Unity 2022.3.31f1 for this assessment.
 * It must be able to run on iOS or Android, the choice of platform is yours
 * Art doesn’t matter but functionality, code and project structure does.
 * You are free to apply your own art or additional functionalities
-* Document any design decisions in comments or seperate .txt
+* Document any design decisions in comments, git history or seperate .txt
 * Provide us with a Github repository link from where we can access your project
 * Include a working iOS or Android application
 
