@@ -12,7 +12,7 @@ We believe it's important to gain good insight into how you work as a Quality As
 
 * If you find a bug in this process (unlikely, but we don't rule it out), please let us know with a good description including a step-by-step plan. Bonus points guaranteed!
 
-## # **Automation**
+## **Automation**
 
 * Use the test scenarios for friendlies to develop an approach for automating tests. 
    * How would you approach this? 
