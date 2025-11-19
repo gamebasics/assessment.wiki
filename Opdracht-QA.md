@@ -1,20 +1,26 @@
-Hierbij ontvang je onze opdracht. Klasse dat je hier je tijd in wilt stoppen!
+Please find our assignment attached. Great that you want to dedicate your time to this!
 
-We vinden het belangrijk dat we goed inzicht krijgen in hoe je te werk gaat als Quality Assurance Engineer. Deze opdracht moet ons daarbij helpen.
+We believe it's important to gain good insight into how you work as a Quality Assurance Engineer. This assignment should help us with that.
 
-**Opdracht: “Stel testscenario's op voor OSM oefenwedstrijden en vertaal deze naar een aanpak voor automatische tests”**
+**Assignment: “Set up test scenarios for OSM friendlies and translate this into an approach for automated tests”**
 
-Scenario’s
-* Bekijk de feature “oefenwedstrijden” ([https://www.onlinesoccermanager.nl/League/Friendlies](https://www.onlinesoccermanager.nl/League/Friendlies)) binnen OSM en denk na over scenario's die een gebruiker tegen zou kunnen komen. 
-* Beschrijf de testscenario’s vanuit verschillende relevante invalshoeken (denk bijv. aan resolutie, platform, netwerk) zodat deze goed uit te voeren zijn door een collega. Beperk je tot de 10 scenario's die jij het belangrijkste vindt.
-* Vind je in dit proces een bug (onwaarschijnlijk, maar we sluiten het niet uit) laat dit ons weten in een goede beschrijving incl. stappenplan. Bonuspunten gegarandeerd!
+**Scenarios**
 
-Automatiseren
-* Gebruik de testscenario's voor oefenwedstrijden om een aanpak op te stellen voor het automatiseren van tests binnen de game-engine Unity. Hoe zou je dit aanpakken? Welke testvorm zou je gebruiken voor welk scenario?
-* Geef ons inzicht in de stappen die je onderneemt voor het automatiseren. Beschrijf deze in maximaal één a4-tje, incl. eventueel schematisch overzicht.
+* View the “Friendlies” feature (https://www.onlinesoccermanager.nl/League/Friendlies) within OSM and think about scenarios that a user might encounter.
+* Describe the test scenarios from different relevant perspectives (e.g., resolution, platform, network) so that they can be easily executed by a colleague. Limit yourself to the 10 scenarios that you consider most important.
+* If you find a bug in this process (unlikely, but we don't rule it out), please let us know with a good description including a step-by-step plan. Bonus points guaranteed!
 
-In de uiteindelijke beoordeling van de gemaakte opdracht kijken we vooral naar de onderbouwing van je gemaakte keuzes. We willen graag weten waarom je bepaalde beslissingen neemt.
+**Automation**
 
-Graag zouden wij de opdracht binnen een week van je ontvangen. Mocht dit niet gaan lukken, laat het ons dan even weten! Nadat we de opdracht hebben beoordeeld, laten we je weten of er een gesprek volgt.
+* Use the test scenarios for friendlies to develop an approach for automating tests. 
+   * How would you approach this? 
+   * Which form of testing would you use for which scenario?
+* Give us insight into the steps you will take for automation. 
 
-Als je vragen hebt, schroom niet om ze te stellen. Heel veel succes!
+_Describe this in a maximum of one A4 page, including a schematic overview if applicable._
+
+In the final assessment of the completed assignment, we will primarily look at the substantiation of your choices. We would like to know why you make certain decisions.
+
+We would like to receive the assignment from you within a week. If this is not possible, please let us know! After we have assessed the assignment, we will let you know whether an interview will follow.
+
+If you have any questions, don't hesitate to ask them. Good luck!
