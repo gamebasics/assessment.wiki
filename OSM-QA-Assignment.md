@@ -20,7 +20,7 @@ We believe it's important to gain good insight into how you work as a Quality As
 
 * Give us insight into the steps you will take for automation. 
 
-> _Describe this in a maximum of one A4 page, including a schematic overview if applicable._
+     _Describe this (automation approach) in a maximum of one A4 page, including a schematic overview if applicable._
 
 In the final assessment of the completed assignment, we will primarily look at the substantiation of your choices. We would like to know why you make certain decisions.
 
