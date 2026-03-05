@@ -24,7 +24,7 @@ We value a good technical implementation of the UI, where the platform specific 
 
 Think carefully for which vacancy you are applying for. Is this for Android? Then create your assignment in Android Studio. Are you applying for web? Then deliver a website. Is the vacancy more focused on the backend? Then show what you have in the field of .NET and concentrate on the simulation and not on the graphical end result.
 
-In the final assessment of the assignment made, we look at architecture, maintainability, extensibility and testability.
+In the final assessment of the assignment made, we look at architecture, maintainability, extensibility and testability. Feel free to use AI tools, but try to keep it to a minimum. We really want to see your own coding style and problem solving in action.
 
 We would like to receive the order from you within a week. If this doesn't work, please let us know! Have your code and a working application downloadable from GitHub. After we've reviewed the assignment, we'll let you know if an interview follows. 
 If you have any questions, don't hesitate to ask them. Good luck!
