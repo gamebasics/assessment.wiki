@@ -8,7 +8,7 @@ Our Project Manager and Game designers are happy with the way this game works, b
 * Refactor the codebase and make sure the [SOLID](https://en.wikipedia.org/wiki/SOLID) principles are followed.
 * Add at least 5 unit tests to prove the simulation and sorting logic are working correctly.
 * In the 2nd round the team "Netherlands" will suffer from an injury wave and the team strength is reduced by 20%. Solve this elegantly in the code and make the user is notified in the UI/Console.
-* The teams are sorted randomly and we want the league standings to be sorted in the following order:
+* The league standings should be sorted in the following order:
 1. Points
 2. Goal difference
 3. Goals for
